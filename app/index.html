@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no" class="notranslate">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0B5644">
 <meta name="robots" content="noindex">
+<meta name="google" content="notranslate">
 <title>Pivotaal Cost System</title>
 <link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap">
@@ -146,7 +147,7 @@ td input{min-height:34px;padding:5px 8px;width:92px}td input.wd{width:128px}td i
 <script src="config.js"></script>
 <script>
 'use strict';
-const APP_VERSION='2027-01-01 a',GS_VERSION='2026-12-31 c',START=window.PIVOTAAL_START||'2027-01-01',ROUND=5,OPAY='We have to pay',OADV='Advance paid';
+const APP_VERSION='2027-01-01 b',GS_VERSION='2026-12-31 c',START=window.PIVOTAAL_START||'2027-01-01',ROUND=5,OPAY='We have to pay',OADV='Advance paid';
 /* ---------- small helpers ---------- */
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
